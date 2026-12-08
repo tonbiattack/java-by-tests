@@ -12,7 +12,7 @@ class IntegerIdentityTest {
   }
 
   @Test
-  void Integerの128は参照比較では等しくない() {
+  void Integerの128はHotSpotの既定では参照比較で等しくない() {
     assertFalse(IntegerIdentity.hasSameReference(128, 128));
   }
 }

@@ -12,7 +12,7 @@ public final class DuplicateKeys {
     return values.stream().collect(Collectors.toMap(String::toLowerCase, String::length));
   }
 
-  public static Map<String, Integer> keepingLast(List<String> values) {
+  public static Map<String, Integer> keepingLonger(List<String> values) {
     return values.stream()
         .collect(Collectors.toMap(String::toLowerCase, String::length, BinaryOperator.maxBy(Integer::compare)));
   }

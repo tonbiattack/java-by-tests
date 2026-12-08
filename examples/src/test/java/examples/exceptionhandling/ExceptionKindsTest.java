@@ -4,12 +4,14 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.io.IOException;
 import java.nio.file.Path;
+import java.util.UUID;
 import org.junit.jupiter.api.Test;
 
 class ExceptionKindsTest {
   @Test
   void 存在しないファイルの読み込みはcheckedのIOExceptionを送出する() {
-    assertThrows(IOException.class, () -> ExceptionKinds.read(Path.of("missing-file.txt")));
+    Path missing = Path.of(System.getProperty("java.io.tmpdir"), "java-by-tests-" + UUID.randomUUID() + ".txt");
+    assertThrows(IOException.class, () -> ExceptionKinds.read(missing));
   }
 
   @Test
