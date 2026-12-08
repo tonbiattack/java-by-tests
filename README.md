@@ -16,6 +16,8 @@
 | [TypeScript Demo](https://tonbiattack.github.io/typescript-by-tests/) | TypeScript版の実行可能な教材サイト。 |
 | [Python by Tests](https://github.com/tonbiattack/python-by-tests) | Python / pytest による姉妹リポジトリ。 |
 | [Python Demo](https://tonbiattack.github.io/python-by-tests/) | Python版の実行可能な教材サイト。 |
+| [Go by Tests](https://github.com/tonbiattack/go-by-tests) | Go 1.22 / `testing` による姉妹リポジトリ。 |
+| [Go Demo](https://tonbiattack.github.io/go-by-tests/) | Go版の実行可能な教材サイト。 |
 | [学習順のガイド](./LEARNING_PATH.md) | 関心に応じた開始地点と、Red → Green → Refactor の進め方。 |
 | [Astro 構成ガイド](./docs/ASTRO_GUIDE.md) | このサイトのビルド時処理、ブラウザ側スクリプト、フォルダの責務を実装に対応させて解説。 |
 | [教材拡張ガイド](./docs/EXPANSION_GUIDE.md) | 新しいテーマを選び、Source・Test・表示をそろえて追加するための判断基準。 |
