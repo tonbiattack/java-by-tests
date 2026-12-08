@@ -15,6 +15,6 @@ class DuplicateKeysTest {
 
   @Test
   void merge関数を指定すると重複キーの扱いを明示できる() {
-    assertEquals(4, DuplicateKeys.keepingLast(List.of("Java", "JAVA")).get("java"));
+    assertEquals(4, DuplicateKeys.keepingLonger(List.of("Java", "JAVA")).get("java"));
   }
 }

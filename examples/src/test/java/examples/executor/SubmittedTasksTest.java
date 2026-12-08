@@ -10,12 +10,15 @@ import org.junit.jupiter.api.Test;
 class SubmittedTasksTest {
   @Test
   void submitしたタスクの例外はFutureのgetでExecutionExceptionとして観測する() {
-    try (var executor = Executors.newSingleThreadExecutor()) {
+    var executor = Executors.newSingleThreadExecutor();
+    try {
       var future = SubmittedTasks.submitFailing(executor);
 
       var exception = assertThrows(ExecutionException.class, future::get);
 
       assertEquals(IllegalArgumentException.class, exception.getCause().getClass());
+    } finally {
+      executor.shutdown();
     }
   }
 }
